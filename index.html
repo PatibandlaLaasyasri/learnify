@@ -2,93 +2,83 @@
 <html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LearnHub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 
 <body>
-    <nav class="navbar navbar-expand-md bg-info">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#">
-                <img src="https://avatars.githubusercontent.com/u/111624137?s=280&v=4" width="50" height="50" alt="" />
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Login</a>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                            aria-expanded="false">
-                            Dropdown
-                        </a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">Action</a></li>
-                            <li><a class="dropdown-item" href="#">Another action</a></li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li><a class="dropdown-item" href="#">Something else here</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="./register.html">Register</a>
-                    </li>
-                </ul>
-                <form class="d-flex" role="search">
-                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
-                    <button class="btn btn-outline-success" type="submit">Search</button>
-                </form>
-            </div>
+  <nav class="navbar navbar-expand-md bg-info">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+        aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search Courses">
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <div class="container mt-4 text-center">
+    <h1>Welcome to Learnify</h1>
+    <p>Learn new skills online – Anytime, Anywhere!</p>
+    <a href="#courses" class="btn btn-primary me-2">Browse Courses</a>
+    <a href="register.html" class="btn btn-outline-primary">Sign Up</a>
+  </div>
+  <div class="container mt-5" id="about">
+    <h2 class="mb-4 text-center">Course Categories</h2>
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-4">
+      <div class="col">
+        <div class="card h-100 text-center">
+          <img src="https://img.icons8.com/color/96/000000/code.png" class="card-img-top mx-auto mt-3" style="width:60px;" alt="Programming">
+          <div class="card-body">
+            <h5 class="card-title">Programming</h5>
+            <p class="card-text">Learn Python, C++, Java, and more from scratch.</p>
+          </div>
         </div>
-    </nav>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center">
+          <img src="https://img.icons8.com/color/96/000000/data-sheet.png" class="card-img-top mx-auto mt-3" style="width:60px;" alt="Data Science">
+          <div class="card-body">
+            <h5 class="card-title">Data Science</h5>
+            <p class="card-text">Analyze data and build AI models using Python & R.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center">
+          <img src="https://img.icons8.com/color/96/000000/web-design.png" class="card-img-top mx-auto mt-3" style="width:60px;" alt="Web Development">
+          <div class="card-body">
+            <h5 class="card-title">Web Development</h5>
+            <p class="card-text">Build modern websites and web apps with HTML, CSS, JS, and Bootstrap.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center">
+          <img src="https://img.icons8.com/color/96/000000/artificial-intelligence.png" class="card-img-top mx-auto mt-3" style="width:60px;" alt="AI">
+          <div class="card-body">
+            <h5 class="card-title">AI & ML</h5>
+            <p class="card-text">Learn Artificial Intelligence & Machine Learning techniques.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    <div class="container mt-4">
-        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
-            <div class="col">
-                <div class="card h-100">
-                    <img src="https://image.blob.ix.co.za/Variant/32304/2/Mahindra-Scorpio-N-D-AT-4x2-Z4-7S-2-600x400.png" class="card-img-top" alt="...">
-                    <div class="card-body mt-5">
-                        <h5 class="card-title">SCORPIO-n</h5>
-                        <p class="card-text"></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col">
-                <div class="card h-100">
-                    <img src="https://img.autocarindia.com/mmv_images/colors/20250512022507_Land_Rover_Defender_110_Fuji_White[1].png?w=728&q=75" class="card-img-top" alt="...">
-                    <div class="card-body mt-5">
-                        <h5 class="card-title">DEFENDER</h5>
-                        <p class="card-text"></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col">
-                <div class="card h-100">
-                    <img src="https://img.autocarindia.com/mmv_images/colors/20250512022507_Land_Rover_Defender_110_Fuji_White[1].png?w=728&q=75" class="card-img-top" alt="...">
-                    <div class="card-body">
-                        <h5 class="card-title">FORTUNER</h5>
-                        <p class="card-text"></p>
-                    </div>
-                </div>
-            </div>
-
-
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-        crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
-
 </html>
